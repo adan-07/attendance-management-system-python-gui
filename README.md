@@ -10,7 +10,6 @@ Designed as a class mini-project and built to win competitions.
 
 ### ✓ Student Management
 - Add, edit, delete student records  
-- Roll numbers starting from **241101**  
 - Supports ~70+ students
 
 ### ✓ Attendance System
@@ -82,6 +81,8 @@ BSCS Student
 GitHub: https://github.com/adan-07
 
 ---
+## Check live demo on linked in
+[▶️ View Live Demo on LinkedIn](https://www.linkedin.com/posts/adan07_python-studentproject-github-activity-7397437731821490177-bHKX?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF_78QQBT86_75C71T-eqR9lHuyo67xqJjc)
 
 Feel free to fork, improve, and contribute!
 
